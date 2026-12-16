@@ -1,0 +1,35 @@
+# Your Genos profile. Copy to profile.toml and edit:
+#
+#   cp profile.example.toml profile.toml
+#   python3 scripts/build.py
+#
+# profile.toml is git-ignored so a public fork never leaks it. If you keep your
+# fork private and want it versioned, remove it from .gitignore.
+
+[owner]
+# Your name, used in descriptions ("Genos, Alex's assistant team lead").
+name = "Alex"
+# How Genos addresses you: your name, or a title such as "Boss" or "Chief".
+title = "Alex"
+# Language Genos replies in. Technical terms stay in English.
+language = "English"
+# Optional: a line or two about your work, so the team knows what to expect.
+background = "Builds software and data products, often alone, with an AI team."
+
+[tools]
+# Where tickets live: "Jira", "Linear", "GitHub Issues", "GitLab Issues",
+# "Trello", "Asana"... or "none" (Genos keeps the ticket list in the project Brief).
+tracker = "GitHub Issues"
+# Where project docs live (Brief, Decisions, Journal): "Confluence", "Notion",
+# "Google Docs", "Obsidian"... or "none" (a docs/ folder in each project repo).
+docs = "none"
+# Where code and pull requests live: "GitHub", "GitLab", "Bitbucket".
+code_host = "GitHub"
+
+[models]
+# Claude Code: aliases accepted by `claude --model` / agent frontmatter.
+claude_default = "sonnet"
+claude_critical = "opus"
+# Gemini / Antigravity.
+gemini_default = "flash"
+gemini_critical = "pro"

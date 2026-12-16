@@ -1,0 +1,10 @@
+# Your personal profile. Remove this line only if your copy is private.
+profile.toml
+# Rendered output: rebuilt by scripts/build.py
+dist/
+dist.tmp/
+dist.old/
+.env
+*.key
+__pycache__/
+.DS_Store
